@@ -360,12 +360,12 @@
 
     if (cubeEl) cubeEl.classList.toggle("is-paused", !running);
     if (toggleBtn) {
-      toggleBtn.textContent = running ? "Pause" : "Play";
+      toggleBtn.textContent = running ? "Pause game" : "Play game";
       toggleBtn.setAttribute("aria-pressed", running ? "true" : "false");
       toggleBtn.addEventListener("click", function () {
         running = !running;
         if (cubeEl) cubeEl.classList.toggle("is-paused", !running);
-        toggleBtn.textContent = running ? "Pause" : "Play";
+        toggleBtn.textContent = running ? "Pause game" : "Play game";
         toggleBtn.setAttribute("aria-pressed", running ? "true" : "false");
         if (running) startLoop();
         else if (interval) clearInterval(interval);

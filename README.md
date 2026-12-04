@@ -25,6 +25,17 @@ The Board of Directors section on `/about/` stays hidden while `data/board.json`
 ]
 ```
 
+## Branches and previews
+
+Cloudflare Pages builds this repository with no build step. Each pushed branch gets its own preview at `https://<branch>.ssc-www.pages.dev` (for `draft/v1`: `https://draft-v1.ssc-www.pages.dev`). A merge to `main` publishes sciencesocietycommons.org. Work happens on `draft/*` branches; only the site owner merges to `main`.
+
+## Changing CSS, JavaScript or images
+
+Browsers keep everything under `/assets/` for a year (`_headers`). So:
+
+- After editing `assets/ssc.css` or `assets/branch.js`, update the `?v=` value on its `<link>` or `<script>` tag in every page to the first 8 characters of the file's SHA-1, for example `node -e "console.log(require('crypto').createHash('sha1').update(require('fs').readFileSync('assets/ssc.css')).digest('hex').slice(0,8))"`. Without it, returning visitors keep the old file.
+- A changed image gets a new file name rather than replacing the old file.
+
 ## Local preview
 
 Run any static file server from the repository root, for example:

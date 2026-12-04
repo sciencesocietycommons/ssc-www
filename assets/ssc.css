@@ -2158,3 +2158,25 @@ a:hover {
 .svg-box-sub-dark {
   font-size: 12px;
 }
+
+/* Header lockup: horizontal logo; its background matches the header color #0f171f */
+.site-brand-lockup {
+  line-height: 0;
+}
+
+.site-brand-lockup:hover {
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+.site-lockup {
+  display: block;
+  height: 3.25rem;
+  width: auto;
+}
+
+@media (max-width: 40rem) {
+  .site-lockup {
+    height: 2.5rem;
+  }
+}

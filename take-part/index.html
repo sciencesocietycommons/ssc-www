@@ -349,7 +349,7 @@
         <div class="prose">
           <h2 id="json-graph-heading">Remaking the playlist: the zero-cost JSON linking database</h2>
           <p>Traditional playlists run in one fixed line, and commercial video algorithms decide what plays next for engagement rather than public understanding. Science Society Commons replaces both with an intentional, open JSON graph where every contributor's clip connects to everybody else's.</p>
-          <p>To keep storage and hosting costs at zero without losing fidelity, the commons never stores video files and never requires a paid database server:</p>
+          <p>Contributors keep their videos on their own accounts and add small JSON files on GitHub, so the plan needs only free hosting:</p>
           <ol class="step-list">
             <li><strong>Contributors host their own media.</strong> Each creator or lab uploads their video to their own video account, keeping full bandwidth and audience ownership.</li>
             <li><strong>One tiny JSON file declares both ends of the link.</strong> A contributor submits a small JSON file (<code>nodes/node-id.json</code>) on GitHub declaring its front-end incoming parent (<code>incoming_from</code>) and its back-end next-step options (<code>outgoing_choices</code>), including pathway tags for guided auto-play.</li>

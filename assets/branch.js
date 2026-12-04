@@ -241,11 +241,11 @@
     if (prevBtn) prevBtn.addEventListener("click", function () { showSlide(current - 1); startTimer(); });
     if (nextBtn) nextBtn.addEventListener("click", function () { showSlide(current + 1); startTimer(); });
     if (toggleBtn) {
-      toggleBtn.textContent = playing ? "Pause deck" : "Play deck";
+      toggleBtn.textContent = playing ? "Pause slides" : "Play slides";
       toggleBtn.setAttribute("aria-pressed", playing ? "true" : "false");
       toggleBtn.addEventListener("click", function () {
         playing = !playing;
-        toggleBtn.textContent = playing ? "Pause deck" : "Play deck";
+        toggleBtn.textContent = playing ? "Pause slides" : "Play slides";
         toggleBtn.setAttribute("aria-pressed", playing ? "true" : "false");
         if (playing) startTimer();
         else if (timer) clearInterval(timer);
@@ -472,7 +472,7 @@
           b.addEventListener("click", function () {
             if (autoTimer) { clearInterval(autoTimer); autoTimer = null; }
             if (ch.open || !ch.target) {
-              if (logEl) logEl.textContent = "Open ring selected: this branch is not made yet. A contributor claims it by submitting a JSON pull request on GitHub.";
+              if (logEl) logEl.textContent = "Open ring selected: this branch is not made yet. Once project repositories open, a contributor will claim it with a JSON pull request on GitHub.";
             } else {
               renderNode(ch.target, "Followed manual branch choice to " + ch.target + ".");
             }

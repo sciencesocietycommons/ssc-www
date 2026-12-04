@@ -65,7 +65,7 @@
       <div class="container">
         <div class="prose">
           <h2 id="academic-heading">Researcher, faculty, and graduate student pathways</h2>
-          <p>Individual research groups can contribute a single hardware build, short discovery video, story branch, or evaluation module without maintaining a separate outreach website. Every pull request preserves contributor credit, lab context, and upstream citations inside the shared cladogram:</p>
+          <p>Individual research groups can contribute a single hardware build, short discovery video, story branch, or evaluation module without maintaining a separate outreach website. Each contribution will carry its contributor's credit, lab context, and upstream citations inside the shared cladogram:</p>
         </div>
         <div class="role-grid">
           <article class="role-card">
@@ -220,7 +220,7 @@
             <li><strong>Pull the project parameters from GitHub.</strong> Check the repository's shared guide: build plans, video specs, intro and outro templates, character tags, or evaluation schemas.</li>
             <li><strong>Create locally and host on your own account.</strong> Produce your video, animation, build run, or local evaluation using your own tools, and publish video outputs on your own or your lab's video hosting account.</li>
             <li><strong>Submit a small attribution JSON node.</strong> Open a pull request adding one JSON file that points to your video link, names your role and lab or team context, cites upstream work, declares whether the story is real or imagined, and lists open follow-up prompts.</li>
-            <li><strong>Stewards review and merge the branch.</strong> Community stewards verify safety boundaries, labels, and parent links before merging, adding your node to the wider cladogram and opening new "not made yet" rings for downstream teams.</li>
+            <li><strong>Planned: review and merge.</strong> Once project repositories open, reviewers will verify safety boundaries, labels, and parent links before merging, adding your node to the wider cladogram and opening new "not made yet" rings for downstream teams.</li>
           </ol>
         </div>
       </div>
@@ -243,7 +243,7 @@
         <h2 id="attribution-heading">Shared attribution and lineage JSON fields</h2>
         <p>Every project page adapts four core attribution and lineage fields so graduate students, faculty, clinicians, farmers, and evaluators keep clear credit and connect their node to upstream mentors and downstream communities. These schemas are proposed drafts; the public project repositories are not published yet.</p>
         <div class="schema-header">
-          <p class="schema-label">Starter cross-project attribution JSON example:</p>
+          <p class="schema-label">Starter cross-project attribution JSON example (made-up example):</p>
           <button type="button" class="btn-copy" data-copy-target="schema-shared-attribution">Copy JSON</button>
         </div>
         <pre class="schema-block"><code id="schema-shared-attribution">{
@@ -326,7 +326,7 @@
           </article>
           <article class="card role-card">
             <h3>Researcher and creator co-productions</h3>
-            <p>Browse GitHub nodes tagged with <code>"animation_script_open": true</code> to find graduate students or labs sharing raw discovery outlines, then team up so both the lab and your creative channel receive full credit.</p>
+            <p>You will be able to browse GitHub nodes tagged with <code>"animation_script_open": true</code> to find graduate students or labs sharing raw discovery outlines, then team up so both the lab and your creative channel receive full credit.</p>
           </article>
         </div>
       </div>
@@ -347,21 +347,21 @@
 <section class="frame-card frame-dark band band-paper" id="json-graph-architecture" aria-labelledby="json-graph-heading">
       <div class="container">
         <div class="prose">
-          <h2 id="json-graph-heading">Remaking the playlist: the zero-cost JSON linking database</h2>
-          <p>Traditional playlists run in one fixed line, and commercial video algorithms decide what plays next for engagement rather than public understanding. Science Society Commons replaces both with an intentional, open JSON graph where every contributor's clip connects to everybody else's.</p>
+          <h2 id="json-graph-heading">Branching links in place of a playlist</h2>
+          <p>A playlist runs in one line. Contributors will link each video to the ones before and after it, so a viewer chooses what comes next.</p>
           <p>Contributors keep their videos on their own accounts and add small JSON files on GitHub, so the plan needs only free hosting:</p>
           <ol class="step-list">
             <li><strong>Contributors host their own media.</strong> Each creator or lab uploads their video to their own video account, keeping full bandwidth and audience ownership.</li>
             <li><strong>One tiny JSON file declares both ends of the link.</strong> A contributor submits a small JSON file (<code>nodes/node-id.json</code>) on GitHub declaring its front-end incoming parent (<code>incoming_from</code>) and its back-end next-step options (<code>outgoing_choices</code>), including pathway tags for guided auto-play.</li>
-            <li><strong>Stewards approve, and a static index compiles automatically.</strong> When a steward merges a pull request, a free GitHub Action validates every link and compiles all individual node files into one lightweight static <code>graph/index.json</code> file served from Cloudflare Pages.</li>
-            <li><strong>Viewers choose manually or play a guided pathway.</strong> Any browser reads <code>graph/index.json</code> directly to show clickable next-step choices at the end of a clip, or to advance automatically along a chosen pathway (for example, real records only, a policy comparison arc, or a lab-to-animation lineage).</li>
+            <li><strong>Planned: review and an index file.</strong> A reviewer will merge each pull request, and a free GitHub Action will check the links and build one index file. None of this is built yet.</li>
+            <li><strong>Planned: choose or follow a pathway.</strong> Viewers will pick each next clip or follow a guided pathway (for example, real records only).</li>
           </ol>
         </div>
 
         <div class="pathway-demo" data-pathway-demo>
           <div class="pathway-header">
             <div>
-              <p class="rollover-kicker">Interactive prototype (planned static graph player)</p>
+              <p class="rollover-kicker">Interactive prototype with made-up example nodes (planned static graph player)</p>
               <h3>Test manual branching vs. guided auto-play pathways</h3>
             </div>
             <div class="pathway-mode-controls">
@@ -393,7 +393,7 @@
 
         <div class="prose">
           <div class="schema-header">
-            <p class="schema-label">Proposed bidirectional JSON node record (front-end parent + back-end next-step choices):</p>
+            <p class="schema-label">Proposed bidirectional JSON node record (front-end parent + back-end next-step choices) (made-up example):</p>
             <button type="button" class="btn-copy" data-copy-target="schema-bidirectional">Copy JSON</button>
           </div>
           <pre class="schema-block"><code id="schema-bidirectional">{
@@ -484,7 +484,7 @@
         <div class="prose">
           <p class="schema-label">Planned early-stage repository layout on <code>github.com/sciencesocietycommons</code> (blueprint, in preparation):</p>
           <pre class="schema-block"><code>sciencesocietycommons/
-  ssc-www/                 # Static site + compiled graph/index.json (Cloudflare Pages)
+  ssc-www/                 # Static site (Cloudflare Pages)
   scibuilder-labs/         # Planned: 3D STL parts, sensor CSV templates, nodes/*.json
   cure-stories/            # Planned: real/imagined title specs, nodes/*.json
   science-infused/         # Planned: shared cast lore/, intro-outro/, nodes/*.json
@@ -495,68 +495,6 @@
       </div>
     
       <img class="frame-corner-mark corner-left" src="/assets/brand/ssc-emblem-light.png" width="64" height="64" alt="" aria-hidden="true">
-    </section>
-    <div class="frame-break" aria-hidden="true">
-      <span class="frame-break-line"></span>
-      <svg width="48" height="24" viewBox="0 0 48 24" fill="none">
-        <path d="M4 12H22L30 6H42" stroke="#17a398" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M22 12L30 18H42" stroke="#8fd3a8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="22" cy="12" r="2.75" fill="#17a398"/>
-        <circle cx="42" cy="6" r="2.75" fill="#17a398"/>
-        <circle cx="42" cy="18" r="2.75" stroke="#17a398" stroke-width="2" fill="#f6f4ee"/>
-      </svg>
-      <span class="frame-break-line"></span>
-    </div>
-<section class="frame-card frame-dark band band-paper" id="builder-inspiration" aria-labelledby="inspiration-heading">
-      <div class="container">
-        <div class="prose">
-          <h2 id="inspiration-heading">External builder inspiration for open source media</h2>
-          <p>Individual builders across the web are already using modern AI and 3D coding tools to build interactive worlds, physics simulations, and public-data visuals. In <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/">Google's roundup of 14 Gemini 4 builder projects</a>, several community builds illustrate the exact styles of interactive media that contributors can port or adapt into open source branches for Science Society Commons:</p>
-        </div>
-        <div class="table-wrap table-wide">
-          <table class="schema-table">
-            <thead>
-              <tr>
-                <th scope="col">External builder example</th>
-                <th scope="col">What it demonstrates</th>
-                <th scope="col">How it maps to Science Society Commons</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/">19th-century Parisian optics lab</a> (92 tunable brass and glass instruments) &amp; <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/">3D pendulum wave simulation</a></td>
-                <td>Interactive scientific instruments and physics patterns built from a single reference image or simulation script.</td>
-                <td>Inspires open interactive lab explainers for <a href="/projects/scibuilder/">SciBuilder Bottle Lapse Labs</a> and historical lab stories in <a href="/projects/lineage/">The Lineage of Science Impact</a>.</td>
-              </tr>
-              <tr>
-                <td><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/">Interactive meadow of 52,000 wildflowers</a></td>
-                <td>Biological and ecological systems rendered live with reactive environmental motion.</td>
-                <td>Shows how animated ecological runs can pair beside real bottle-terrarium time-lapses in <a href="/projects/scibuilder/">SciBuilder</a>.</td>
-              </tr>
-              <tr>
-                <td><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/">Turning messy public data into 14 interactive 3D tools</a></td>
-                <td>Converting scattered public records into clear, explorable visual tools.</td>
-                <td>Directly parallels privacy-cleared public visualizers in <a href="/projects/phylomosaic/">PhyloMosaic</a> and global reach comparisons in <a href="/projects/cure-stories/">Branching Cure Stories</a>.</td>
-              </tr>
-              <tr>
-                <td><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/">Glowing 3D Earth</a>, <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/">3D voxel koi pond</a>, &amp; <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/">3D island lagoon with dynamic weather</a></td>
-                <td>Playable 3D and voxel environments created quickly from natural-language prompts and agent workflows.</td>
-                <td>Maps directly to open voxel worlds in <a href="/projects/tic-tac-toe-test/">Civic Science Tic-Tac-Toe Test</a> and shared-cast settings in <a href="/projects/adventure-series/">Science Infused</a>.</td>
-              </tr>
-              <tr>
-                <td><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/">Animated miniature world inside a UI slider</a></td>
-                <td>Turning an ordinary interface control into a reactive micro-story.</td>
-                <td>Inspires interactive branching choice controls and visual transitions across all six projects without heavy frameworks.</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="prose roadmap-teaser">
-          <p>These external links are shared strictly as creative inspiration; Science Society Commons is an independent nonprofit and does not require any paid API or specific model to participate.</p>
-        </div>
-      </div>
-    
-      <img class="frame-corner-mark corner-right" src="/assets/brand/ssc-emblem-dark.png" width="64" height="64" alt="" aria-hidden="true">
     </section>
     <div class="frame-break" aria-hidden="true">
       <span class="frame-break-line"></span>
@@ -597,7 +535,7 @@
           <ul class="bullet-list">
             <li><strong>Node language:</strong> A filled circle represents a published video or data node; an open ring represents a branch that no creator has made yet.</li>
             <li><strong>Scientist-to-animator handoff:</strong> Researchers who record audio or write a short discovery outline can set <code>"animation_script_open": true</code> in their JSON node so animators and illustrators know they are welcome to produce a visual adaptation.</li>
-            <li><strong>Real vs. imagined labeling:</strong> Keep the real or imagined track visible on opening title cards and inside the JSON record so audiences always know whether they are watching documentary evidence or a speculative future.</li>
+            <li><strong>Real vs. imagined labeling:</strong> Keep the real or imagined track visible on opening title cards and inside the JSON record so audiences know whether they are watching documentary evidence or a speculative future.</li>
           </ul>
         </div>
       </div>
@@ -620,8 +558,8 @@
         <h2 id="guidelines-heading">Contribution guidelines</h2>
         <p>Science Society Commons welcomes curious, constructive work from university researchers, graduate students, educators, clinicians, farmers, artists, and community members around the world.</p>
         <ul class="bullet-list">
-          <li><strong>Label real and imagined stories clearly.</strong> Mark every video record as either a real account (documentary, lab data, or lived history) or an imagined future (fiction, animation, or AI-generated scenario) so viewers always know what they are watching.</li>
-          <li><strong>Keep the commons safe for everyone.</strong> We do not link videos that contain hate speech, harassment, graphic violence, disinformation presented as verified medical advice, or illegal content. Stewards may decline or remove JSON links that cross these boundaries.</li>
+          <li><strong>Label real and imagined stories clearly.</strong> Mark every video record as either a real account (documentary, lab data, or lived history) or an imagined future (fiction, animation, or AI-generated scenario) so viewers know what they are watching.</li>
+          <li><strong>Keep the commons safe for everyone.</strong> We do not link videos that contain hate speech, harassment, graphic violence, disinformation presented as verified medical advice, or illegal content. Reviewers will decline or remove JSON links that cross these boundaries.</li>
           <li><strong>Follow your video host's rules.</strong> Because contributors host videos on their own accounts rather than on this site, every linked video must also follow the terms and safety rules of its host platform.</li>
         </ul>
       </div>
@@ -642,7 +580,7 @@
 <section class="frame-card frame-light band band-paper band-cta" aria-labelledby="where-heading">
       <div class="container prose">
         <h2 id="where-heading">Where the work happens</h2>
-        <p>All public code, branching JSON records, and project repositories live in the Science Society Commons GitHub organization. Individual project repositories are still in preparation, and a contact form will be added here later.</p>
+        <p>The site's code is in the Science Society Commons GitHub organization. Project repositories are in preparation.</p>
         <a class="btn btn-primary" href="https://github.com/sciencesocietycommons">Open the GitHub organization</a>
       </div>
     

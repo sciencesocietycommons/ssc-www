@@ -74,7 +74,7 @@
 <section class="frame-card frame-light band band-paper" aria-labelledby="about-project-heading">
       <div class="container prose">
         <h2 id="about-project-heading">What PhyloMosaic is</h2>
-        <p>PhyloMosaic is an open source evaluation platform built from open source components. Evaluators and research teams run it on their own machines to match analysis inputs across time and track how science-and-society programs perform.</p>
+        <p>PhyloMosaic is an open source evaluation platform built from open source components. Evaluators and research teams will be able to run it on their own machines to match analysis inputs across time and track how science-and-society programs perform.</p>
         <p>The larger aim is to let universities and community organizations connect their local evaluations to shared data and new data collection across sites while keeping sensitive participant data private. As the project moves into Science Society Commons as open source software, researchers and evaluators will shape how those private multi-site comparisons work.</p>
       </div>
     
@@ -158,7 +158,7 @@
     <text x="512" y="146" class="svg-box-sub">Stories, and civic-science sites</text>
     <text x="512" y="166" class="svg-small-label">No raw participant IDs exported</text>
 
-    <text x="410" y="218" text-anchor="middle" class="svg-footnote">The local engine runs today; cross-site privacy connectors are designed in the open on GitHub.</text>
+    <text x="410" y="218" text-anchor="middle" class="svg-footnote">A local version runs today. Cross-site connections are planned.</text>
   </svg>
 </figure>
         </div>
@@ -197,14 +197,8 @@
           <article class="role-card role-card-slate">
             <p class="card-tag">Evaluators and collaborators</p>
             <h3>Co-design private cross-site comparisons</h3>
-            <p>Help define the open privacy boundary that will let separate universities compare aggregated program patterns without ever sharing raw participant rows.</p>
+            <p>Help define the open privacy boundary. Sites would compare aggregated patterns; raw records stay on each site's machine.</p>
           </article>
-        </div>
-        <div class="prose">
-          <div class="commons-callout">
-            <h3>How PhyloMosaic connects to the wider commons</h3>
-            <p>PhyloMosaic serves as the local evaluation layer across all five storytelling and hardware branches, letting teams evaluate <a href="/projects/scibuilder/">SciBuilder</a> kits, <a href="/projects/lineage/">Lineage</a> media, or <a href="/projects/tic-tac-toe-test/">Civic Science Tic-Tac-Toe Test</a> workshops privately before sharing anonymized lessons.</p>
-          </div>
         </div>
       </div>
     
@@ -225,12 +219,12 @@
       <div class="container">
         <div class="prose">
           <h2 id="framework-heading">Repository parameters and local-first evaluation framework</h2>
-          <p>Unlike the video-first storytelling projects, PhyloMosaic uses GitHub to coordinate open source analysis code, shared input schemas, attribution metadata, and privacy boundaries across local installations:</p>
+          <p>Unlike the video-first storytelling projects, the PhyloMosaic repository on GitHub will hold open source analysis code, shared input schemas, attribution metadata, and privacy boundaries for local installations:</p>
         </div>
         <div class="param-grid">
           <div class="param-card">
             <h3>Local-first execution</h3>
-            <p>Evaluators install and run the platform on their own machines so raw participant records stay on those machines.</p>
+            <p>Evaluators will be able to install and run the platform on their own machines, keeping raw participant records there.</p>
           </div>
           <div class="param-card">
             <h3>Matched analysis inputs across time</h3>
@@ -238,7 +232,7 @@
           </div>
           <div class="param-card">
             <h3>Privacy-preserving cross-site links</h3>
-            <p>Planned aggregation schemas will let separate sites share anonymized summary patterns and compare results without exposing individual data.</p>
+            <p>Planned aggregation schemas will let separate sites share anonymized summary patterns and compare results.</p>
           </div>
           <div class="param-card">
             <h3>Evidence into public stories</h3>
@@ -265,7 +259,7 @@
         <h2 id="schema-heading">JSON branching tree and attribution schema</h2>
         <p>Developers and evaluators coordinate code modules, schema definitions, attribution metadata, and privacy reviews through GitHub issues and pull requests, keeping local data private while improving the shared open source engine.</p>
         <div class="schema-header">
-          <p class="schema-label">Proposed starter JSON metadata shape for matching local evaluation inputs across time:</p>
+          <p class="schema-label">Proposed starter JSON metadata shape for matching local evaluation inputs across time (made-up example):</p>
           <button type="button" class="btn-copy" data-copy-target="schema-phylomosaic">Copy JSON</button>
         </div>
         <pre class="schema-block"><code id="schema-phylomosaic">{
@@ -288,9 +282,7 @@
   &quot;next_prompts&quot;: [
     &quot;Review minimum cell-size thresholds for cross-site summaries&quot;,
     &quot;Add cohort retention indicator mapping for semester courses&quot;
-  ],
-  &quot;creator_channel_name&quot;: &quot;Example Creator or Lab Channel&quot;,
-  &quot;aspect_ratio&quot;: &quot;local_app_or_16:9&quot;
+  ]
 }</code></pre>
         <div class="table-wrap">
           <table class="schema-table">
@@ -346,16 +338,6 @@
               <td><code>next_prompts</code></td>
               <td>Optional</td>
               <td>Open schema or privacy questions for other evaluators to review.</td>
-            </tr>
-                        <tr>
-              <td><code>creator_channel_name</code></td>
-              <td>Optional</td>
-              <td>Channel or studio name credited on the cladogram so viewers discover your brand directly.</td>
-            </tr>
-            <tr>
-              <td><code>aspect_ratio</code></td>
-              <td>Optional</td>
-              <td>Format tag such as "9:16" (vertical short) or "16:9" (widescreen episode or walkthrough).</td>
             </tr>
             </tbody>
           </table>
@@ -421,7 +403,6 @@
       <div class="container prose">
         <h2 id="start-heading">Start here</h2>
         <p>This project's GitHub repository is not public yet. Read the shared contribution workflow, attribution JSON fields, and guidelines while the first repositories are prepared.</p>
-        <p class="inspiration-note">For external inspiration on turning scattered public records into clear visual tools, see the 14 interactive public-data tools highlighted in <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/">Google's Gemini 4 builder projects roundup</a> and our <a href="/take-part/#builder-inspiration">builder inspiration table</a>.</p>
         <a class="btn btn-primary" href="/take-part/">See how to take part</a>
       </div>
     
